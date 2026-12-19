@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Atmaj%20Khatavkar&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Ethical%20Hacker%20%7C%20Bug%20Bounty%20Hunter%20%7C%20Security%20Researcher&descAlignY=56&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Atmaj%20Ketan%20Khatavkar&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Ethical%20Hacker%20%7C%20Bug%20Bounty%20Hunter%20%7C%20Security%20Researcher&descAlignY=56&descSize=17" width="100%"/>
 
 <div align="center">
 
@@ -113,7 +113,7 @@
         <img src="https://cyber.comolho.com/static/img/logo.png" height="40" alt="Com Olho logo"/><br/>
         <b>Com Olho</b>
       </a><br/>
-      <sub>Bug Bounty Researcher</sub>
+      <sub>@atmajkingmaker</sub>
     </td>
   </tr>
 </table>
@@ -177,18 +177,6 @@
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atmajkhatavkar404&layout=compact&theme=radical&hide_border=true&title_color=8A2BE2&text_color=ffffff&bg_color=0d1117" height="160px"/>
 </div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atmajkhatavkar404&theme=react-dark&bg_color=0d1117&color=ffffff&line=8A2BE2&point=8A2BE2&hide_border=true" width="95%" alt="Activity graph"/>
-</div>
-
-<details>
-<summary><b>🏆 GitHub Trophies — click to expand</b></summary>
-<br/>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=atmajkhatavkar404&theme=radical&no-frame=true&no-bg=true&margin-w=4" width="95%" alt="GitHub trophies"/>
-</div>
-</details>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
