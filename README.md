@@ -49,9 +49,10 @@
 | Organization / Platform | Highlight |
 |---|---|
 | **NASA** | Valid security vulnerability reported & acknowledged (VDP) |
-| **BrandMuscles** | Valid security vulnerability reported & acknowledged |
-| **Independent & Platform Research** | 28+ valid security bugs discovered across public & private programs |
-| **HackerOne & Bugcrowd** | Active Security Researcher — [HackerOne](https://hackerone.com/atmajkhatavkar) · [Bugcrowd](https://bugcrowd.com/atmajkhatavkar404) |
+| **U.S. Department of State** | Hall of Fame — Valid security vulnerability disclosure |
+| **BrandMuscle** | Hall of Fame — Valid security vulnerability disclosure |
+| **Eightfold AI** | Hall of Fame — Valid security vulnerability disclosure |
+| **Elan Group** | Hall of Fame — Valid security vulnerability disclosure |
 
 ### 🏅 Hall of Fame — Logo Wall
 
@@ -59,27 +60,64 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%">
-      <img src="https://www.google.com/s2/favicons?domain=nasa.gov&amp;sz=128" height="38" alt="NASA logo"/><br/>
+    <td align="center" colspan="2" width="33%">
+      <img src="https://www.google.com/s2/favicons?domain=nasa.gov&amp;sz=128" height="42" alt="NASA logo"/><br/>
       <b>NASA</b><br/>
       <sub>Vulnerability Disclosure · Valid</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.builtin.com/cdn-cgi/image/f=auto,fit=contain,w=200,h=200,q=100/sites/www.builtin.com/files/2024-02/brandmuscle_logo.JPEG;sz=128" height="38" alt="BrandMuscles logo"/><br/>
-      <b>BrandMuscles</b><br/>
-      <sub>Security Acknowledgement</sub>
+    <td align="center" colspan="2" width="33%">
+      <img src="https://cdn.freebiesupply.com/logos/large/2x/us-department-of-state-2-logo-png-transparent.png" height="42" alt="U.S. Department of State logo"/><br/>
+      <b>U.S. Department of State</b><br/>
+      <sub>Hall of Fame · VDP</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/hackerone/ffffff" height="38" alt="HackerOne logo"/><br/>
-      <b>HackerOne</b><br/>
-      <sub>Bug Bounty Researcher</sub>
+    <td align="center" colspan="2" width="33%">
+      <img src="https://cdn.builtin.com/cdn-cgi/image/f=auto,fit=contain,w=200,h=200,q=100/sites/www.builtin.com/files/2024-02/brandmuscle_logo.JPEG" height="42" alt="BrandMuscle logo"/><br/>
+      <b>BrandMuscle</b><br/>
+      <sub>Hall of Fame · Valid</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/bugcrowd/ffffff" height="38" alt="Bugcrowd logo"/><br/>
-      <b>Bugcrowd</b><br/>
+  </tr>
+  <tr>
+    <td align="center" colspan="3" width="50%">
+      <img src="https://eightfold.ai/wp-content/uploads/logo_color.png" height="42" alt="Eightfold AI logo"/><br/>
+      <b>Eightfold AI</b><br/>
+      <sub>Hall of Fame · Valid</sub>
+    </td>
+    <td align="center" colspan="3" width="50%">
+      <img src="https://media.assettype.com/freepressjournal/2022-12/13e05c00-dbda-4ffe-91c4-95ee661ed395/1631871079664.jpg" height="42" alt="Elan Group logo"/><br/>
+      <b>Elan Group</b><br/>
+      <sub>Hall of Fame · Valid</sub>
+    </td>
+  </tr>
+</table>
+
+### 🎯 Bug Bounty Platforms
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://hackerone.com/atmajkhatavkar" target="_blank">
+        <img src="https://cdn.simpleicons.org/hackerone/ffffff" height="40" alt="HackerOne logo"/><br/>
+        <b>HackerOne</b>
+      </a><br/>
+      <sub>@atmajkhatavkar</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://bugcrowd.com/atmajkhatavkar404" target="_blank">
+        <img src="https://cdn.simpleicons.org/bugcrowd/ffffff" height="40" alt="Bugcrowd logo"/><br/>
+        <b>Bugcrowd</b>
+      </a><br/>
+      <sub>@atmajkhatavkar404</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://cyber.comolho.com" target="_blank">
+        <img src="https://cyber.comolho.com/static/img/logo.png" height="40" alt="Com Olho logo"/><br/>
+        <b>Com Olho</b>
+      </a><br/>
       <sub>Bug Bounty Researcher</sub>
     </td>
   </tr>
+</table>
+
   <!-- Add more Hall of Fame entries by duplicating a <td> block below:
   <tr>
     <td align="center" width="25%">
