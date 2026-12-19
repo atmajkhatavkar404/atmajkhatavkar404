@@ -65,7 +65,7 @@
       <sub>Vulnerability Disclosure · Valid</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://www.google.com/s2/favicons?domain=brandmuscles.com&amp;sz=128" height="38" alt="BrandMuscles logo"/><br/>
+      <img src="https://www.builtinnyc.com/company/brandmuscle/teams&amp;sz=128" height="38" alt="BrandMuscles logo"/><br/>
       <b>BrandMuscles</b><br/>
       <sub>Security Acknowledgement</sub>
     </td>
