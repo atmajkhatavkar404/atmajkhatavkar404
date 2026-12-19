@@ -13,7 +13,7 @@
 
 <br/>
 
-**[🛡️ About](#-about-me) · [🏅 Certifications](#-certifications) · [🔧 Tech Arsenal](#-tech-arsenal) · [📊 GitHub Stats](#-github-stats) · [🌐 Connect](#-connect-with-me)**
+**[🛡️ About](#-about-me) · [🏆 Hall of Fame](#-achievements--hall-of-fame) · [🏅 Certifications](#-certifications) · [🔧 Tech Arsenal](#-tech-arsenal) · [📊 GitHub Stats](#-github-stats) · [🌐 Connect](#-connect-with-me)**
 
 </div>
 
@@ -22,10 +22,11 @@
 ## 🛡️ About Me
 
 - 🔍 **Ethical Hacker & Bug Bounty Hunter** focused on identifying and responsibly disclosing security vulnerabilities
+- 🎯 **28+ valid security vulnerabilities** discovered and reported across organizations and bug bounty platforms
 - 🕵️ Experienced in **Bug Hunting, Ethical Hacking, and Deep & Dark Web** threat research
-- 🛡️ Specialising in **access control, authentication flaws, API security, and vulnerability assessment**
-- 🐧 Daily-driving **Linux, Kali Linux, and Ubuntu** for security testing and research
-- 🤝 Open to **cybersecurity opportunities**, internships, and security research collaborations
+- 🛡️ Specialising in **access control, authentication flaws, API security, network pentesting, and vulnerability assessment**
+- 🐧 Daily-driving **Linux, Kali Linux, and Ubuntu** for security testing and automation
+- 🤝 Open to **cybersecurity opportunities**, penetration testing engagements, and security research collaborations
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ethical_Hacker-%238A2BE2.svg?style=for-the-badge&logo=Hackaday&logoColor=white"/>
@@ -36,10 +37,59 @@
 
 ### 🎯 Current Focus
 
-- 🔭 Hunting vulnerabilities across **Bug Bounty** programs
+- 🔭 Hunting vulnerabilities across **HackerOne**, **Bugcrowd**, and independent VDP programs
 - 🕵️ Exploring **Deep & Dark Web** OSINT and threat intelligence
+- 🐍 Building open-source **Python** security automation and recon tools
 - 📚 Expanding hands-on offensive & defensive cybersecurity certifications
-- 🤝 Connecting with fellow security researchers and cybersecurity teams
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🏆 Achievements & Hall of Fame
+
+| Organization / Platform | Highlight |
+|---|---|
+| **NASA** | Valid security vulnerability reported & acknowledged (VDP) |
+| **BrandMuscles** | Valid security vulnerability reported & acknowledged |
+| **Independent & Platform Research** | 28+ valid security bugs discovered across public & private programs |
+| **HackerOne & Bugcrowd** | Active Security Researcher — [HackerOne](https://hackerone.com/atmajkhatavkar) · [Bugcrowd](https://bugcrowd.com/atmajkhatavkar404) |
+
+### 🏅 Hall of Fame — Logo Wall
+
+*Programs and organizations that have recognised my security research and valid vulnerability disclosures.*
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://www.google.com/s2/favicons?domain=nasa.gov&amp;sz=128" height="38" alt="NASA logo"/><br/>
+      <b>NASA</b><br/>
+      <sub>Vulnerability Disclosure · Valid</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://www.google.com/s2/favicons?domain=brandmuscles.com&amp;sz=128" height="38" alt="BrandMuscles logo"/><br/>
+      <b>BrandMuscles</b><br/>
+      <sub>Security Acknowledgement</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/hackerone/ffffff" height="38" alt="HackerOne logo"/><br/>
+      <b>HackerOne</b><br/>
+      <sub>Bug Bounty Researcher</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/bugcrowd/ffffff" height="38" alt="Bugcrowd logo"/><br/>
+      <b>Bugcrowd</b><br/>
+      <sub>Bug Bounty Researcher</sub>
+    </td>
+  </tr>
+  <!-- Add more Hall of Fame entries by duplicating a <td> block below:
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://www.google.com/s2/favicons?domain=EXAMPLE.COM&amp;sz=128" height="38" alt="Company logo"/><br/>
+      <b>Company Name</b><br/>
+      <sub>Hall of Fame · Valid</sub>
+    </td>
+  </tr>
+  -->
+</table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
@@ -98,4 +148,23 @@
 <summary><b>🏆 GitHub Trophies — click to expand</b></summary>
 <br/>
 <div align="center">
-  <img src="
+  <img src="https://github-profile-trophy.vercel.app/?username=atmajkhatavkar404&theme=radical&no-frame=true&no-bg=true&margin-w=4" width="95%" alt="GitHub trophies"/>
+</div>
+</details>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/atmaj-khatavkar" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%238A2BE2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://hackerone.com/atmajkhatavkar" target="_blank"><img src="https://img.shields.io/badge/HackerOne-%238A2BE2.svg?style=for-the-badge&logo=hackerone&logoColor=white" alt="HackerOne"/></a>
+  <a href="https://bugcrowd.com/atmajkhatavkar404" target="_blank"><img src="https://img.shields.io/badge/Bugcrowd-%238A2BE2.svg?style=for-the-badge&logo=bugcrowd&logoColor=white" alt="Bugcrowd"/></a>
+  <a href="https://github.com/atmajkhatavkar404" target="_blank"><img src="https://img.shields.io/badge/GitHub-%238A2BE2.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random quote card" width="70%"/>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
