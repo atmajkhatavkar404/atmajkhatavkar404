@@ -13,7 +13,7 @@
 
 <br/>
 
-**[🛡️ About](#-about-me) · [🏆 Hall of Fame](#-achievements--hall-of-fame) · [🏅 Certifications](#-certifications) · [🔧 Tech Arsenal](#-tech-arsenal) · [📊 GitHub Stats](#-github-stats) · [🌐 Connect](#-connect-with-me)**
+**[🛡️ About](#-about-me) · [🏆 Hall of Fame](#-achievements--hall-of-fame) · [🏅 Certifications](#-certifications) · [🔧 Tech Arsenal](#-tech-arsenal) · [🌐 Connect](#-connect-with-me)**
 
 </div>
 
@@ -169,16 +169,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=atmajkhatavkar404&show_icons=true&theme=radical&hide_border=true&title_color=8A2BE2&icon_color=8A2BE2&text_color=ffffff&bg_color=0d1117&include_all_commits=true&count_private=true" height="180px"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=atmajkhatavkar404&theme=radical&hide_border=true&ring=8A2BE2&fire=8A2BE2&currStreakLabel=8A2BE2" height="180px"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atmajkhatavkar404&layout=compact&theme=radical&hide_border=true&title_color=8A2BE2&text_color=ffffff&bg_color=0d1117" height="160px"/>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
 ## 🌐 Connect With Me
 
